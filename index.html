@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copia: a private budgeting app by Adam Price</title>
+<meta name="description" content="Copia is a private budgeting web app for Canadians with uneven income: every account in one view, budgets that say what is safe to spend today, and an AI assistant that only proposes changes. Built by Adam Price.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Copia: a private budgeting app by Adam Price">
+<meta property="og:description" content="Every account in one view, safe to spend today, and an AI assistant that only proposes. Django on Vercel serverless, built privacy first.">
+<meta property="og:image" content="media/videos/dashboard-loop.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#main">Copia</a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#stories">Stories</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#built">How it's built</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#numbers">Numbers</a></li>
+        <li><a href="https://adamcraigprice.vercel.app/">Adam Price</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="hero-text">
+      <div>
+        <h1 id="hero-title"><span>Adam Price presents</span>Copia</h1>
+        <p class="pitch">A private budgeting app that puts every bank and investment account in one view, says what's safe to spend today, and has an AI assistant that only proposes changes you confirm.</p>
+      </div>
+      <div class="hero-side">
+        <p>Built for a student whose income swings between co-op terms and school terms. A full Django app running on Vercel serverless, designed privacy first.</p>
+        <div class="buttons">
+          <a class="btn primary" href="#stories">Watch the stories</a>
+          <a class="btn ghost" href="https://adamcraigprice.vercel.app/">adamcraigprice.vercel.app</a>
+        </div>
+        <p>The code is private and available on request.</p>
+      </div>
+    </div>
+    <div class="frame">
+      <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>Copia: Home</span></div>
+      <div class="hero-media">
+        <video autoplay loop muted playsinline preload="auto" poster="media/videos/dashboard-loop.jpg" aria-label="The Copia home dashboard: safe to spend today, the month-end projection, net worth and insights." width="1280" height="800">
+          <source src="media/videos/dashboard-loop.mp4" type="video/mp4">
+        </video>
+        <img src="media/videos/dashboard-loop.jpg" alt="The Copia home dashboard: safe to spend today, the month-end projection, net worth and insights." width="1280" height="800">
+      </div>
+    </div>
+  </div>
+</section>
+<div class="wrap"><p class="hero-note">Every screenshot and video on this page uses a made-up demo account ("Alex", a co-op student) with fake statements. No real data.</p></div>
+
+<section class="band" id="stories" aria-labelledby="stories-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="stories-title">Five user stories</h2>
+      <p class="lede">Short silent clips recorded in Chromium on the demo account, each under a minute.</p>
+    </div>
+    <div class="stories">
+
+      <article class="story">
+        <video controls preload="none" playsinline muted poster="media/videos/start-of-term.jpg" width="1280" height="800" aria-label="Video: Start of term">
+          <source src="media/videos/start-of-term.mp4" type="video/mp4">
+          <a href="media/videos/start-of-term.mp4">Download the Start of term video</a>
+        </video>
+        <div class="body">
+          <h3>Start of term</h3>
+          <p class="meta">42 seconds · statement import</p>
+          <p>Alex drops in a month of statements from three banks at once: two CSV exports and a Wealthsimple PDF. One review screen shows every row with a cleaned merchant name, a suggested category and a flag on anything already imported.</p>
+          <p>Nothing is added until Alex confirms, and a whole file can be undone. Files are parsed in memory on the server and never written to disk.</p>
+        </div>
+      </article>
+
+      <article class="story">
+        <video controls preload="none" playsinline muted poster="media/videos/can-i-spend-this.jpg" width="1280" height="800" aria-label="Video: Can I spend this?">
+          <source src="media/videos/can-i-spend-this.mp4" type="video/mp4">
+          <a href="media/videos/can-i-spend-this.mp4">Download the Can I spend this? video</a>
+        </video>
+        <div class="body">
+          <h3>Can I spend this?</h3>
+          <p class="meta">29 seconds · budgets, sinking funds, goals</p>
+          <p>The dashboard answers the everyday question: what's safe to spend today, after setting money aside for sinking funds and goals.</p>
+          <p>Daily, weekly and monthly budgets carry what's left into the next period, and each fund and goal shows whether it's on track.</p>
+        </div>
+      </article>
+
+      <article class="story">
+        <video controls preload="none" playsinline muted poster="media/videos/got-a-co-op-job.jpg" width="1280" height="800" aria-label="Video: Got a co-op job">
+          <source src="media/videos/got-a-co-op-job.mp4" type="video/mp4">
+          <a href="media/videos/got-a-co-op-job.mp4">Download the Got a co-op job video</a>
+        </video>
+        <div class="body">
+          <h3>Got a co-op job</h3>
+          <p class="meta">48 seconds · AI assistant, live on a real model</p>
+          <p>Alex tells the assistant about a new co-op job in plain words. It proposes the income and shows the effect on the plan, with every number computed in Python.</p>
+          <p>Nothing changes until Alex confirms, and the change log then records the change as made by the AI.</p>
+        </div>
+      </article>
+
+      <article class="story">
+        <video controls preload="none" playsinline muted poster="media/videos/wheres-my-money.jpg" width="1280" height="800" aria-label="Video: Where's my money?">
+          <source src="media/videos/wheres-my-money.mp4" type="video/mp4">
+          <a href="media/videos/wheres-my-money.mp4">Download the Where's my money? video</a>
+        </video>
+        <div class="body">
+          <h3>Where's my money?</h3>
+          <p class="meta">39 seconds · net worth, investments, trends</p>
+          <p>Net worth across chequing, savings, a TFSA and a credit card, in Canadian dollars, with the US dollar account converted at the Bank of Canada rate.</p>
+          <p>The TFSA shows its holdings and contribution room, and Trends shows where the spending went.</p>
+        </div>
+      </article>
+
+      <article class="story">
+        <video controls preload="none" playsinline muted poster="media/videos/linking-a-bank.jpg" width="1280" height="800" aria-label="Video: Linking a bank">
+          <source src="media/videos/linking-a-bank.mp4" type="video/mp4">
+          <a href="media/videos/linking-a-bank.mp4">Download the Linking a bank video</a>
+        </video>
+        <div class="body">
+          <h3>Linking a bank</h3>
+          <p class="meta">51 seconds · Plaid Link in Sandbox</p>
+          <p>Alex links a bank through Plaid Link (here Plaid's Sandbox) with their own Plaid keys. Access is read-only: nothing in the app can move money.</p>
+          <p>The shared accounts then show on Bank connections and under Accounts, and stay in sync from webhooks, a daily cron and a Sync now button.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="band tint" id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="features-title">What it does</h2>
+      <p class="lede">Twelve of the app's pages. Screenshots follow your light or dark setting where the app has both; select one to open it full size.</p>
+    </div>
+    <div class="grid">
+
+      <figure class="card">
+        <a class="shot" href="media/shots/home-light.webp"><picture><source srcset="media/shots/home-dark.webp" media="(prefers-color-scheme: dark)"><img src="media/shots/home-light.webp" width="1600" height="1543" loading="lazy" alt="Home: safe to spend today, the month-end projection, net worth, insight cards and last month's spending by category."></picture></a>
+        <figcaption><h3>Home</h3><p>Safe to spend today, the month-end projection, net worth and insight cards, in CAD.</p></figcaption>
+      </figure>
+
+      <figure class="card">
+        <a class="shot" href="media/shots/budgets-light.webp"><picture><source srcset="media/shots/budgets-dark.webp" media="(prefers-color-scheme: dark)"><img src="media/shots/budgets-light.webp" width="1600" height="1000" loading="lazy" alt="Budgets: daily, weekly and monthly budgets with rollover, and what's safe to spend today across them."></picture></a>
+        <figcaption><h3>Budgets with rollover</h3><p>Daily, weekly and monthly category budgets. What's left carries forward or goes to savings.</p></figcaption>
+      </figure>
+
+      <figure class="card">
+        <a class="shot" href="media/shots/sinking-funds-light.webp"><img src="media/shots/sinking-funds-light.webp" width="1600" height="1000" loading="lazy" alt="Sinking funds for holiday gifts, textbooks and a laptop: what to put by each month and whether each is on track."></a>
+        <figcaption><h3>Sinking funds and goals</h3><p>Money put by each month for gifts, textbooks or a laptop, set aside before safe to spend.</p></figcaption>
+      </figure>
+
+      <figure class="card">
+        <a class="shot" href="media/shots/terms-light.webp"><picture><source srcset="media/shots/terms-dark.webp" media="(prefers-color-scheme: dark)"><img src="media/shots/terms-light.webp" width="1600" height="1000" loading="lazy" alt="Co-op and school terms: what each one earned, spent and left over, and a weekly allowance for the term under way."></picture></a>
+        <figcaption><h3>Co-op and school terms</h3><p>Income modelled as dated periods: what each term earned, spent and left, and a weekly allowance.</p></figcaption>
+      </figure>
+
+      <figure class="card">
+        <a class="shot" href="media/shots/runway-light.webp"><img src="media/shots/runway-light.webp" width="1600" height="1000" loading="lazy" alt="Runway: how long savings last at current spending, with and without planned income."></a>
+        <figcaption><h3>Runway</h3><p>How long savings last at today's pace, with and without the income already planned.</p></figcaption>
+      </figure>
+
+      <figure class="card">
+        <a class="shot" href="media/shots/net-worth-light.webp"><picture><source srcset="media/shots/net-worth-dark.webp" media="(prefers-color-scheme: dark)"><img src="media/shots/net-worth-light.webp" width="1600" height="1000" loading="lazy" alt="Net worth over a year across cash, registered accounts and debt, in CAD with US dollars converted."></picture></a>
+        <figcaption><h3>Net worth</h3><p>Cash, registered accounts and debt over a year, with US dollars at the Bank of Canada rate.</p></figcaption>
+      </figure>
+
+      <figure class="card">
+        <a class="shot" href="media/shots/tfsa-account-light.webp"><img src="media/shots/tfsa-account-light.webp" width="1600" height="2541" loading="lazy" alt="A TFSA's page: contribution room, balance history, money-weighted returns and holdings."></a>
+        <figcaption><h3>Investments</h3><p>Holdings, money-weighted returns and TFSA, FHSA and RRSP contribution room per account.</p></figcaption>
+      </figure>
+
+      <figure class="card">
+        <a class="shot" href="media/shots/trends-light.webp"><picture><source srcset="media/shots/trends-dark.webp" media="(prefers-color-scheme: dark)"><img src="media/shots/trends-light.webp" width="1600" height="3198" loading="lazy" alt="Trends: the month-end projection, month over month, week over week, savings rate, top merchants and a spending calendar."></picture></a>
+        <figcaption><h3>Trends</h3><p>Month over month, week over week, savings rate, top merchants and a spending calendar.</p></figcaption>
+      </figure>
+
+      <figure class="card">
+        <a class="shot" href="media/shots/imported-statement-light.webp"><img src="media/shots/imported-statement-light.webp" width="1600" height="1000" loading="lazy" alt="One month's CIBC Visa statement after import: cleaned merchant names and categories learned from earlier reviews, with undo."></a>
+        <figcaption><h3>Statement import</h3><p>BMO, CIBC and Wealthsimple CSV and PDF statements, plus a column-mapping screen for any other layout.</p></figcaption>
+      </figure>
+
+      <figure class="card">
+        <a class="shot" href="media/shots/transactions-light.webp"><img src="media/shots/transactions-light.webp" width="1600" height="1000" loading="lazy" alt="Transactions from every account, cleaned merchant names, linked transfers and categories you can change in place."></a>
+        <figcaption><h3>Transactions</h3><p>Every account in one list. Transfers between your own accounts don't count as spending.</p></figcaption>
+      </figure>
+
+      <figure class="card">
+        <a class="shot" href="media/shots/ai-chat-light.webp"><img src="media/shots/ai-chat-light.webp" width="1600" height="1269" loading="lazy" alt="The AI assistant answers from numbers the app computes in Python, and lists what it looked at."></a>
+        <figcaption><h3>AI assistant (optional)</h3><p>Off by default. Answers from figures the app computes and lists the tools it used.</p></figcaption>
+      </figure>
+
+      <figure class="card">
+        <a class="shot" href="media/shots/ai-proposal-light.webp"><img src="media/shots/ai-proposal-light.webp" width="1600" height="2502" loading="lazy" alt="Told about a new co-op job in plain language, the assistant proposes the income and shows its effect; nothing changes until you confirm."></a>
+        <figcaption><h3>Proposals you confirm</h3><p>Changes come back as a preview with their effect on the plan. Nothing applies until you confirm.</p></figcaption>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+<section class="band" id="built" aria-labelledby="built-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="built-title">How it's built</h2>
+      <p class="lede">One Django app on Vercel's free tier, with no background worker. Anything slow runs inside a request on a time budget and picks up where it stopped on the next trigger.</p>
+    </div>
+
+    <figure class="diagram">
+      <svg class="wide" viewBox="0 0 1000 560" role="img" aria-labelledby="dw-t dw-d">
+        <title id="dw-t">Copia architecture</title>
+        <desc id="dw-d">Three triggers reach Django on Vercel: the browser, a daily Vercel cron with a secret, and Plaid webhooks with a verified signature. Django holds the services, a time budget, field encryption and the AI gateway with its redaction scanner. It talks to Neon Postgres, the Plaid API read-only, Groq or Cloudflare Workers AI with only cleaned fields, and the Bank of Canada for exchange rates. There are no background workers.</desc>
+        <defs>
+          <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="d-head" d="M0 0 10 5 0 10z"/></marker>
+        </defs>
+        <g>
+          <rect class="d-box" x="20" y="40" width="210" height="90" rx="10"/>
+          <text class="d-t" x="38" y="72">Browser</text>
+          <text class="d-s" x="38" y="94">Server-rendered pages</text>
+          <text class="d-s" x="38" y="112">htmx + Alpine, strict CSP</text>
+
+          <rect class="d-box" x="20" y="210" width="210" height="90" rx="10"/>
+          <text class="d-t" x="38" y="242">Vercel Cron</text>
+          <text class="d-s" x="38" y="264">GET /cron/daily/ once a day</text>
+          <text class="d-s" x="38" y="282">Bearer secret, constant-time</text>
+
+          <rect class="d-box" x="20" y="380" width="210" height="90" rx="10"/>
+          <text class="d-t" x="38" y="412">Plaid webhooks</text>
+          <text class="d-s" x="38" y="434">ES256 JWT verified,</text>
+          <text class="d-s" x="38" y="452">body hash checked</text>
+        </g>
+        <g>
+          <path class="d-line" d="M230 85H316" marker-end="url(#aw)"/>
+          <text class="d-l" x="273" y="77" text-anchor="middle">HTTPS</text>
+          <path class="d-line" d="M230 255H316" marker-end="url(#aw)"/>
+          <text class="d-l" x="273" y="247" text-anchor="middle">daily</text>
+          <path class="d-line" d="M230 425H316" marker-end="url(#aw)"/>
+          <text class="d-l" x="273" y="417" text-anchor="middle">webhook</text>
+        </g>
+        <g>
+          <rect class="d-core" x="320" y="20" width="360" height="480" rx="14"/>
+          <text class="d-tc" x="340" y="52">Django 6.1 on Vercel</text>
+          <text class="d-sc" x="340" y="73">Serverless Python function, region iad1</text>
+
+          <rect class="d-inner" x="340" y="92" width="320" height="70" rx="8"/>
+          <text class="d-t" x="356" y="120">Views and services</text>
+          <text class="d-s" x="356" y="142">Every query scoped to the user, audited writes</text>
+
+          <rect class="d-inner" x="340" y="174" width="320" height="70" rx="8"/>
+          <text class="d-t" x="356" y="202">TimeBudget</text>
+          <text class="d-s" x="356" y="224">Stops under 300 s, resumes on the next trigger</text>
+
+          <rect class="d-inner" x="340" y="256" width="320" height="130" rx="8"/>
+          <text class="d-t" x="356" y="284">AI gateway</text>
+          <text class="d-s" x="356" y="305">Caps, pacing, Groq and Cloudflare fallback</text>
+          <rect class="d-guard" x="354" y="318" width="292" height="54" rx="6"/>
+          <text class="d-g" x="368" y="340">Redaction scanner</text>
+          <text class="d-s" x="368" y="360">Blocks 9 kinds of identifiers</text>
+
+          <rect class="d-inner" x="340" y="398" width="320" height="86" rx="8"/>
+          <text class="d-t" x="356" y="426">Encrypted fields</text>
+          <text class="d-s" x="356" y="448">MultiFernet with key rotation,</text>
+          <text class="d-s" x="356" y="466">HMAC blind indexes for lookups</text>
+        </g>
+        <g>
+          <path class="d-line" d="M680 85H766" marker-end="url(#aw)"/>
+          <text class="d-l" x="723" y="77" text-anchor="middle">SQL, SSL</text>
+          <path class="d-line" d="M680 205H766" marker-end="url(#aw)"/>
+          <text class="d-l" x="723" y="197" text-anchor="middle">read-only</text>
+          <path class="d-line" d="M660 330H766" marker-end="url(#aw)"/>
+          <text class="d-l" x="718" y="322" text-anchor="middle">clean fields</text>
+          <path class="d-line" d="M680 445H766" marker-end="url(#aw)"/>
+          <text class="d-l" x="723" y="437" text-anchor="middle">FX</text>
+        </g>
+        <g>
+          <rect class="d-box" x="770" y="40" width="210" height="90" rx="10"/>
+          <text class="d-t" x="788" y="72">Neon Postgres</text>
+          <text class="d-s" x="788" y="94">Pooled connections,</text>
+          <text class="d-s" x="788" y="112">migrations at build only</text>
+
+          <rect class="d-box" x="770" y="160" width="210" height="90" rx="10"/>
+          <text class="d-t" x="788" y="192">Plaid API</text>
+          <text class="d-s" x="788" y="214">Transactions, Balance,</text>
+          <text class="d-s" x="788" y="232">Investments; user's own keys</text>
+
+          <rect class="d-box" x="770" y="280" width="210" height="100" rx="10"/>
+          <text class="d-t" x="788" y="312">Groq / Cloudflare</text>
+          <text class="d-s" x="788" y="334">Workers AI, user's own keys,</text>
+          <text class="d-s" x="788" y="352">no training on prompts</text>
+
+          <rect class="d-box" x="770" y="410" width="210" height="70" rx="10"/>
+          <text class="d-t" x="788" y="440">Bank of Canada</text>
+          <text class="d-s" x="788" y="462">USD to CAD rates</text>
+        </g>
+        <text class="d-s" x="500" y="536" text-anchor="middle">No background workers: requests, one daily cron and webhooks do all the work.</text>
+      </svg>
+
+      <svg class="narrow" viewBox="0 0 360 820" role="img" aria-labelledby="dn-t dn-d">
+        <title id="dn-t">Copia architecture</title>
+        <desc id="dn-d">The browser, a daily Vercel cron and Plaid webhooks reach Django on Vercel, which holds the services, a time budget, the AI gateway with its redaction scanner and field encryption. Django talks to Neon Postgres, the Plaid API read-only, Groq or Cloudflare Workers AI and the Bank of Canada. There are no background workers.</desc>
+        <defs>
+          <marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="d-head" d="M0 0 10 5 0 10z"/></marker>
+        </defs>
+        <rect class="d-box" x="6" y="8" width="108" height="76" rx="8"/>
+        <text class="d-t" x="60" y="34" text-anchor="middle">Browser</text>
+        <text class="d-s" x="60" y="54" text-anchor="middle">pages, htmx,</text>
+        <text class="d-s" x="60" y="70" text-anchor="middle">strict CSP</text>
+        <rect class="d-box" x="126" y="8" width="108" height="76" rx="8"/>
+        <text class="d-t" x="180" y="34" text-anchor="middle">Daily cron</text>
+        <text class="d-s" x="180" y="54" text-anchor="middle">Vercel, with</text>
+        <text class="d-s" x="180" y="70" text-anchor="middle">a secret</text>
+        <rect class="d-box" x="246" y="8" width="108" height="76" rx="8"/>
+        <text class="d-t" x="300" y="34" text-anchor="middle">Webhooks</text>
+        <text class="d-s" x="300" y="54" text-anchor="middle">from Plaid,</text>
+        <text class="d-s" x="300" y="70" text-anchor="middle">JWT verified</text>
+        <path class="d-line" d="M60 84V116" marker-end="url(#an)"/>
+        <path class="d-line" d="M180 84V116" marker-end="url(#an)"/>
+        <path class="d-line" d="M300 84V116" marker-end="url(#an)"/>
+
+        <rect class="d-core" x="6" y="120" width="348" height="440" rx="12"/>
+        <text class="d-tc" x="22" y="150">Django 6.1 on Vercel</text>
+        <text class="d-sc" x="22" y="170">Serverless Python function</text>
+        <rect class="d-inner" x="20" y="186" width="320" height="62" rx="7"/>
+        <text class="d-t" x="34" y="211">Views and services</text>
+        <text class="d-s" x="34" y="232">Scoped to the user, audited writes</text>
+        <rect class="d-inner" x="20" y="258" width="320" height="62" rx="7"/>
+        <text class="d-t" x="34" y="283">TimeBudget</text>
+        <text class="d-s" x="34" y="304">Stops under 300 s, resumes later</text>
+        <rect class="d-inner" x="20" y="330" width="320" height="128" rx="7"/>
+        <text class="d-t" x="34" y="355">AI gateway</text>
+        <text class="d-s" x="34" y="375">Caps, pacing, provider fallback</text>
+        <rect class="d-guard" x="32" y="388" width="296" height="56" rx="6"/>
+        <text class="d-g" x="44" y="411">Redaction scanner</text>
+        <text class="d-s" x="44" y="431">Blocks 9 kinds of identifiers</text>
+        <rect class="d-inner" x="20" y="468" width="320" height="78" rx="7"/>
+        <text class="d-t" x="34" y="493">Encrypted fields</text>
+        <text class="d-s" x="34" y="513">MultiFernet with key rotation,</text>
+        <text class="d-s" x="34" y="531">HMAC blind indexes for lookups</text>
+
+        <path class="d-line" d="M92 560V592" marker-end="url(#an)"/>
+        <path class="d-line" d="M268 560V592" marker-end="url(#an)"/>
+
+        <rect class="d-box" x="6" y="596" width="168" height="78" rx="8"/>
+        <text class="d-t" x="20" y="622">Neon Postgres</text>
+        <text class="d-s" x="20" y="642">pooled, SSL,</text>
+        <text class="d-s" x="20" y="660">migrations at build</text>
+        <rect class="d-box" x="186" y="596" width="168" height="78" rx="8"/>
+        <text class="d-t" x="200" y="622">Plaid API</text>
+        <text class="d-s" x="200" y="642">read-only products,</text>
+        <text class="d-s" x="200" y="660">user's own keys</text>
+        <rect class="d-box" x="6" y="686" width="168" height="78" rx="8"/>
+        <text class="d-t" x="20" y="712">Groq / Cloudflare</text>
+        <text class="d-s" x="20" y="732">clean fields only,</text>
+        <text class="d-s" x="20" y="750">no training</text>
+        <rect class="d-box" x="186" y="686" width="168" height="78" rx="8"/>
+        <text class="d-t" x="200" y="712">Bank of Canada</text>
+        <text class="d-s" x="200" y="732">USD to CAD rates</text>
+        <text class="d-s" x="180" y="796" text-anchor="middle">No background workers: requests, a daily</text>
+        <text class="d-s" x="180" y="814" text-anchor="middle">cron and webhooks do all the work.</text>
+      </svg>
+      <figcaption>Three triggers, one serverless app, four outside services. Vercel's Hobby plan allows one cron a day and 300 seconds a request, so every long job is idempotent and resumable.</figcaption>
+    </figure>
+
+    <div class="flows">
+      <div>
+        <h3>Requests</h3>
+        <p>Server-rendered Django templates with htmx and Alpine's CSP build. After sign-in the dashboard fires a "sync if stale" request for bank data, so signing in itself stays fast.</p>
+      </div>
+      <div>
+        <h3>One daily cron</h3>
+        <p>A single endpoint runs a registry of jobs (Plaid sync, exchange rates, rollovers, AI check-ins and summaries, clean-up) user by user inside a 240-second budget. Users it doesn't reach wait for the next run.</p>
+      </div>
+      <div>
+        <h3>Webhooks</h3>
+        <p>Plaid tells the app when new transactions are ready. Each webhook's signed JWT and body hash are checked with Plaid's key, fetched with that user's own credentials, and the sync saves its cursor after every page so any trigger can resume it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint" id="security" aria-labelledby="security-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="security-title">Security and privacy</h2>
+      <p class="lede">It holds people's bank data, so most rules are enforced by tests rather than by convention.</p>
+    </div>
+    <ul class="checks">
+      <li><h3>Scoped to each user</h3><p>Every model owned by a user starts its queries from that user, so another user's row is a 404. A test walks every URL pattern, and a new endpoint without a cross-user case fails the suite.</p></li>
+      <li><h3>Field encryption</h3><p>Account names, notes, raw bank text, Plaid tokens, AI keys and chat messages are encrypted at rest. HMAC blind indexes allow lookups and dedupe, and a command rotates keys.</p></li>
+      <li><h3>Approved sign-ups</h3><p>Anyone can sign up, but each account waits for an admin to approve it from a signed, seven-day email link. Unapproved accounts are purged after 14 days.</p></li>
+      <li><h3>2FA guards the admin</h3><p>Every admin page needs an authenticator code entered in the current session. Users can turn on TOTP 2FA with recovery codes, and sign-in has lockouts and rate limits.</p></li>
+      <li><h3>No banking identifiers to the AI</h3><p>Prompts are built only from cleaned fields: date, merchant, amount, category and totals. A scanner in the gateway blocks card numbers, SINs, transit numbers, emails, phone numbers, tokens and more before anything is sent.</p></li>
+      <li><h3>Leak tests</h3><p>Fake statements salted with names, addresses, card numbers and SINs go through import and Plaid sync, then the tests read the bytes the real provider SDKs would send. Any new AI call without a leak case fails the suite.</p></li>
+      <li><h3>Bring your own keys</h3><p>Each user connects their own Plaid and AI keys, stored encrypted. Production code reads no global Plaid or AI key, and a test enforces it.</p></li>
+      <li><h3>No-training providers</h3><p>Only providers whose terms bar training on prompts: Groq, Cloudflare Workers AI, and optionally the Anthropic API.</p></li>
+      <li><h3>Money math in Python</h3><p>Every amount is a Decimal and every sum is computed in Python, never with floats and never by the model. The AI reads finished figures as text.</p></li>
+      <li><h3>The AI only proposes</h3><p>Proposals use strict schemas and a Python preview. Each kind declares what it may write, and confirming refuses anything else. No tool can move money.</p></li>
+      <li><h3>Read-only banking</h3><p>Plaid's Transactions, Balance and Investments products only. Nothing in the app can pay, transfer or read full account numbers.</p></li>
+      <li><h3>Statements stay in memory</h3><p>Uploads are parsed in the request and never written to disk. Only a file hash is kept, and full account numbers are stripped during import.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="stack" aria-labelledby="stack-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="stack-title">Stack</h2>
+    </div>
+    <dl class="stack">
+      <div><dt>Language</dt><dd>Python 3.13</dd></div>
+      <div><dt>Web</dt><dd>Django 6.1, Django REST Framework for chart data</dd></div>
+      <div><dt>Frontend</dt><dd>Server-rendered templates, htmx 2, Alpine.js (CSP build), Chart.js, one hand-written stylesheet; all vendored, no CDNs</dd></div>
+      <div><dt>Auth</dt><dd>django-allauth with TOTP 2FA, django-axes lockouts</dd></div>
+      <div><dt>Database</dt><dd>Neon Postgres (free) in production, SQLite in development</dd></div>
+      <div><dt>Hosting</dt><dd>Vercel Hobby, Python serverless functions, one daily cron</dd></div>
+      <div><dt>Bank data</dt><dd>Plaid (read-only), per-bank CSV parsers, pdfplumber for PDF statements, openpyxl for brokerage exports</dd></div>
+      <div><dt>AI</dt><dd>One gateway over Groq and Cloudflare Workers AI (GPT-OSS 120B by default) and optional Anthropic</dd></div>
+      <div><dt>Encryption</dt><dd>cryptography (MultiFernet) with in-house encrypted and blind-index fields</dd></div>
+      <div><dt>Testing</dt><dd>pytest, pytest-django, Playwright for browser checks and these captures, ruff</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band tint" id="numbers" aria-labelledby="numbers-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="numbers-title">By the numbers</h2>
+      <p class="lede">Counted from the repository on 4 December 2026.</p>
+    </div>
+    <ul class="numbers">
+      <li><strong>3,923</strong><span>automated tests</span></li>
+      <li><strong>10</strong><span>Django apps, 48 models</span></li>
+      <li><strong>13</strong><span>milestones shipped, 99 roadmap tasks done</span></li>
+      <li><strong>3</strong><span>production releases (v1.0 to v1.2) since planning began on 22 October</span></li>
+      <li><strong>30</strong><span>kinds of change the AI can propose</span></li>
+      <li><strong>17</strong><span>read-only tools the AI chat can call</span></li>
+      <li><strong>9</strong><span>kinds of identifier the scanner blocks</span></li>
+      <li><strong>8</strong><span>jobs in the one daily cron</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="highlights" aria-labelledby="highlights-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="highlights-title">Engineering highlights</h2>
+      <p class="lede">Every architectural choice is logged with its reasons and the alternatives. Four I learned the most from:</p>
+    </div>
+    <div class="highlights">
+      <article>
+        <h3>A worker-free app on a free tier</h3>
+        <p>Vercel's Hobby plan has no worker process, one cron a day and a 300-second request limit. Instead of paying for a queue, every slow job runs inside a request under a TimeBudget and is idempotent: Plaid cursors are saved after each page, batches keep their status, and the daily cron goes user by user until its 240 seconds run out.</p>
+        <p class="lesson">Designing for "stop at any point and resume" made the code simpler to test, not harder.</p>
+      </article>
+      <article>
+        <h3>Leak tests that find their own gaps</h3>
+        <p>The tests plant fake names, streets, card numbers and SINs in statements and Plaid payloads, then inspect the bytes each provider SDK would put on the wire. A syntax-tree scan finds every function that calls the AI gateway, so a new caller without a leak case fails the build.</p>
+        <p class="lesson">They found postal codes, emails and street addresses hiding in merchant names, which the cleanup now strips with the scanner's own patterns.</p>
+      </article>
+      <article>
+        <h3>An assistant that can't act on its own</h3>
+        <p>The model never writes to the database. It calls propose tools; Django validates the arguments, builds a preview with numbers computed in Python, and applies the change only when the user confirms. Rows are named by opaque per-user HMAC references, and a guard test rejects any tool whose name sounds like moving money.</p>
+        <p class="lesson">Fitting about 45 tool schemas into a free tier's 8,000 tokens a minute meant picking toolsets in Python for each question, with no extra AI call.</p>
+      </article>
+      <article>
+        <h3>When an API says 200 but the data is old</h3>
+        <p>Plaid can keep answering with cached data while a bank connection silently fails, so the app was writing a stale balance as each new day's. Each sync now asks Plaid when it last heard from the bank, dates balances by that update, never overwrites a newer hand-entered balance, and warns on every page when a bank has stopped updating.</p>
+        <p class="lesson">Trusting a status code isn't the same as trusting the data.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot" aria-labelledby="foot-title">
+  <div class="wrap">
+    <div>
+      <h2 id="foot-title">Adam Price</h2>
+      <p>Fourth-year Computer Science co-op student at the University of Waterloo. Copia's code is private and available on request: get in touch through my website.</p>
+    </div>
+    <div>
+      <a class="btn primary" href="https://adamcraigprice.vercel.app/">adamcraigprice.vercel.app</a>
+      <small>All screens use a made-up demo account. Copia is a personal, non-commercial project.</small>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
