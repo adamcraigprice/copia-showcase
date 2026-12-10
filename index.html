@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Copia: a private budgeting app by Adam Price</title>
-<meta name="description" content="Copia is a private budgeting web app for Canadians with uneven income: every account in one view, budgets that say what is safe to spend today, and an AI assistant that only proposes changes. Built by Adam Price.">
+<meta name="description" content="Copia is a budgeting app I built for myself as a Waterloo co-op student: all my accounts in one place, budgets that tell me what I can spend today, and an AI assistant that suggests changes I approve. By Adam Price.">
 <meta name="color-scheme" content="light dark">
 <meta property="og:title" content="Copia: a private budgeting app by Adam Price">
-<meta property="og:description" content="Every account in one view, safe to spend today, and an AI assistant that only proposes. Django on Vercel serverless, built privacy first.">
+<meta property="og:description" content="A budgeting app I built for my own uneven co-op income: every account in one place, what I can spend today, and an AI assistant that suggests changes I approve.">
 <meta property="og:image" content="media/videos/dashboard-loop.jpg">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -36,16 +36,16 @@
   <div class="wrap">
     <div class="hero-text">
       <div>
-        <h1 id="hero-title"><span>Adam Price presents</span>Copia</h1>
-        <p class="pitch">A private budgeting app that puts every bank and investment account in one view, says what's safe to spend today, and has an AI assistant that only proposes changes you confirm.</p>
+        <h1 id="hero-title"><span>A project by Adam Price</span>Copia</h1>
+        <p class="pitch">A budgeting app I built for myself. It pulls all my bank and investment accounts into one place, tells me how much I can spend today, and has an AI assistant that can suggest changes but can't make them without me.</p>
       </div>
       <div class="hero-side">
-        <p>Built for a student whose income swings between co-op terms and school terms. A full Django app running on Vercel serverless, designed privacy first.</p>
+        <p>My income swings a lot between co-op terms and school terms, and the budgeting apps I tried all assumed a steady paycheque. So I built my own: a Django app on Vercel's free tier, with privacy as the first requirement since it holds my bank data.</p>
         <div class="buttons">
           <a class="btn primary" href="#stories">Watch the stories</a>
           <a class="btn ghost" href="https://adamcraigprice.vercel.app/">adamcraigprice.vercel.app</a>
         </div>
-        <p>The code is private and available on request.</p>
+        <p>The repo is private, but I'm happy to share the code if you ask.</p>
       </div>
     </div>
     <div class="frame">
@@ -59,13 +59,13 @@
     </div>
   </div>
 </section>
-<div class="wrap"><p class="hero-note">Every screenshot and video on this page uses a made-up demo account ("Alex", a co-op student) with fake statements. No real data.</p></div>
+<div class="wrap"><p class="hero-note">Everything on this page comes from a demo account I made up ("Alex", a co-op student) with fake statements, so none of it is my real data.</p></div>
 
 <section class="band" id="stories" aria-labelledby="stories-title">
   <div class="wrap">
     <div class="section-head">
       <h2 id="stories-title">Five user stories</h2>
-      <p class="lede">Short silent clips recorded in Chromium on the demo account, each under a minute.</p>
+      <p class="lede">Short silent clips I recorded in Chromium with Playwright on the demo account. Each one is under a minute.</p>
     </div>
     <div class="stories">
 
@@ -77,8 +77,8 @@
         <div class="body">
           <h3>Start of term</h3>
           <p class="meta">42 seconds · statement import</p>
-          <p>Alex drops in a month of statements from three banks at once: two CSV exports and a Wealthsimple PDF. One review screen shows every row with a cleaned merchant name, a suggested category and a flag on anything already imported.</p>
-          <p>Nothing is added until Alex confirms, and a whole file can be undone. Files are parsed in memory on the server and never written to disk.</p>
+          <p>Alex drops in a month of statements from three banks at once (two CSV exports and a Wealthsimple PDF) and gets one review screen with cleaned-up merchant names, suggested categories and a flag on anything that was already imported.</p>
+          <p>Nothing gets saved until Alex confirms, and a whole file can be undone later. Statements are parsed in memory and never touch the disk, which was one of the first rules I set.</p>
         </div>
       </article>
 
@@ -90,8 +90,8 @@
         <div class="body">
           <h3>Can I spend this?</h3>
           <p class="meta">29 seconds · budgets, sinking funds, goals</p>
-          <p>The dashboard answers the everyday question: what's safe to spend today, after setting money aside for sinking funds and goals.</p>
-          <p>Daily, weekly and monthly budgets carry what's left into the next period, and each fund and goal shows whether it's on track.</p>
+          <p>This is the question I actually open the app for: how much can I spend today once money for sinking funds and goals is set aside?</p>
+          <p>Budgets can be daily, weekly or monthly, and whatever's left rolls into the next period. Each fund and goal shows whether it's on track.</p>
         </div>
       </article>
 
@@ -102,9 +102,9 @@
         </video>
         <div class="body">
           <h3>Got a co-op job</h3>
-          <p class="meta">48 seconds · AI assistant, live on a real model</p>
-          <p>Alex tells the assistant about a new co-op job in plain words. It proposes the income and shows the effect on the plan, with every number computed in Python.</p>
-          <p>Nothing changes until Alex confirms, and the change log then records the change as made by the AI.</p>
+          <p class="meta">48 seconds · AI assistant, recorded live on a real model</p>
+          <p>Alex tells the assistant about a new co-op job the way you'd text a friend. It comes back with a proposed income entry and how it changes the plan month by month. The model writes the words, but Python works out every number.</p>
+          <p>Nothing changes until Alex hits Confirm, and the change log marks the entry as made by the AI.</p>
         </div>
       </article>
 
@@ -116,8 +116,8 @@
         <div class="body">
           <h3>Where's my money?</h3>
           <p class="meta">39 seconds · net worth, investments, trends</p>
-          <p>Net worth across chequing, savings, a TFSA and a credit card, in Canadian dollars, with the US dollar account converted at the Bank of Canada rate.</p>
-          <p>The TFSA shows its holdings and contribution room, and Trends shows where the spending went.</p>
+          <p>Net worth across chequing, savings, a TFSA and a credit card in Canadian dollars. The US dollar account is converted at the Bank of Canada rate.</p>
+          <p>The TFSA page shows its holdings and how much contribution room is left, and Trends shows where the money went.</p>
         </div>
       </article>
 
@@ -129,8 +129,8 @@
         <div class="body">
           <h3>Linking a bank</h3>
           <p class="meta">51 seconds · Plaid Link in Sandbox</p>
-          <p>Alex links a bank through Plaid Link (here Plaid's Sandbox) with their own Plaid keys. Access is read-only: nothing in the app can move money.</p>
-          <p>The shared accounts then show on Bank connections and under Accounts, and stay in sync from webhooks, a daily cron and a Sync now button.</p>
+          <p>Alex links a bank through Plaid Link (Plaid's Sandbox here) using their own Plaid keys. The app only asks Plaid for read-only products, so it has no way to move money.</p>
+          <p>The accounts then show up under Bank connections and Accounts, and stay current through webhooks, a daily cron job and a Sync now button.</p>
         </div>
       </article>
 
@@ -142,7 +142,7 @@
   <div class="wrap">
     <div class="section-head">
       <h2 id="features-title">What it does</h2>
-      <p class="lede">Twelve of the app's pages. Screenshots follow your light or dark setting where the app has both; select one to open it full size.</p>
+      <p class="lede">Twelve pages from the app. Where I have both versions, the screenshots match your light or dark setting. Click one to see it full size.</p>
     </div>
     <div class="grid">
 
@@ -153,22 +153,22 @@
 
       <figure class="card">
         <a class="shot" href="media/shots/budgets-light.webp"><picture><source srcset="media/shots/budgets-dark.webp" media="(prefers-color-scheme: dark)"><img src="media/shots/budgets-light.webp" width="1600" height="1000" loading="lazy" alt="Budgets: daily, weekly and monthly budgets with rollover, and what's safe to spend today across them."></picture></a>
-        <figcaption><h3>Budgets with rollover</h3><p>Daily, weekly and monthly category budgets. What's left carries forward or goes to savings.</p></figcaption>
+        <figcaption><h3>Budgets with rollover</h3><p>Daily, weekly and monthly category budgets. Whatever's left carries forward or goes to savings.</p></figcaption>
       </figure>
 
       <figure class="card">
         <a class="shot" href="media/shots/sinking-funds-light.webp"><img src="media/shots/sinking-funds-light.webp" width="1600" height="1000" loading="lazy" alt="Sinking funds for holiday gifts, textbooks and a laptop: what to put by each month and whether each is on track."></a>
-        <figcaption><h3>Sinking funds and goals</h3><p>Money put by each month for gifts, textbooks or a laptop, set aside before safe to spend.</p></figcaption>
+        <figcaption><h3>Sinking funds and goals</h3><p>Money put aside each month for gifts, textbooks or a laptop, taken out before "safe to spend" is worked out.</p></figcaption>
       </figure>
 
       <figure class="card">
         <a class="shot" href="media/shots/terms-light.webp"><picture><source srcset="media/shots/terms-dark.webp" media="(prefers-color-scheme: dark)"><img src="media/shots/terms-light.webp" width="1600" height="1000" loading="lazy" alt="Co-op and school terms: what each one earned, spent and left over, and a weekly allowance for the term under way."></picture></a>
-        <figcaption><h3>Co-op and school terms</h3><p>Income modelled as dated periods: what each term earned, spent and left, and a weekly allowance.</p></figcaption>
+        <figcaption><h3>Co-op and school terms</h3><p>Income is stored as dated periods, so co-op terms and school terms both fit. Each term shows what it earned, spent and left over.</p></figcaption>
       </figure>
 
       <figure class="card">
         <a class="shot" href="media/shots/runway-light.webp"><img src="media/shots/runway-light.webp" width="1600" height="1000" loading="lazy" alt="Runway: how long savings last at current spending, with and without planned income."></a>
-        <figcaption><h3>Runway</h3><p>How long savings last at today's pace, with and without the income already planned.</p></figcaption>
+        <figcaption><h3>Runway</h3><p>How long my savings last at the current pace, with and without income I already have lined up.</p></figcaption>
       </figure>
 
       <figure class="card">
@@ -198,12 +198,12 @@
 
       <figure class="card">
         <a class="shot" href="media/shots/ai-chat-light.webp"><img src="media/shots/ai-chat-light.webp" width="1600" height="1269" loading="lazy" alt="The AI assistant answers from numbers the app computes in Python, and lists what it looked at."></a>
-        <figcaption><h3>AI assistant (optional)</h3><p>Off by default. Answers from figures the app computes and lists the tools it used.</p></figcaption>
+        <figcaption><h3>AI assistant (optional)</h3><p>Off by default. It answers from numbers the app has already worked out and shows which tools it called.</p></figcaption>
       </figure>
 
       <figure class="card">
         <a class="shot" href="media/shots/ai-proposal-light.webp"><img src="media/shots/ai-proposal-light.webp" width="1600" height="2502" loading="lazy" alt="Told about a new co-op job in plain language, the assistant proposes the income and shows its effect; nothing changes until you confirm."></a>
-        <figcaption><h3>Proposals you confirm</h3><p>Changes come back as a preview with their effect on the plan. Nothing applies until you confirm.</p></figcaption>
+        <figcaption><h3>Proposals you confirm</h3><p>Every change comes back as a preview showing its effect on the plan, and nothing applies until you confirm.</p></figcaption>
       </figure>
 
     </div>
@@ -214,7 +214,7 @@
   <div class="wrap">
     <div class="section-head">
       <h2 id="built-title">How it's built</h2>
-      <p class="lede">One Django app on Vercel's free tier, with no background worker. Anything slow runs inside a request on a time budget and picks up where it stopped on the next trigger.</p>
+      <p class="lede">It's one Django app on Vercel's free tier, with no background worker. Anything slow runs inside a normal request with a time budget and picks up where it left off the next time something triggers it.</p>
     </div>
 
     <figure class="diagram">
@@ -369,21 +369,21 @@
         <text class="d-s" x="180" y="796" text-anchor="middle">No background workers: requests, a daily</text>
         <text class="d-s" x="180" y="814" text-anchor="middle">cron and webhooks do all the work.</text>
       </svg>
-      <figcaption>Three triggers, one serverless app, four outside services. Vercel's Hobby plan allows one cron a day and 300 seconds a request, so every long job is idempotent and resumable.</figcaption>
+      <figcaption>Vercel's Hobby plan gives me one cron run a day and 300 seconds per request, so every long job has to be safe to stop halfway and run again.</figcaption>
     </figure>
 
     <div class="flows">
       <div>
         <h3>Requests</h3>
-        <p>Server-rendered Django templates with htmx and Alpine's CSP build. After sign-in the dashboard fires a "sync if stale" request for bank data, so signing in itself stays fast.</p>
+        <p>Pages are server-rendered Django templates with htmx and Alpine's CSP build. After you sign in, the dashboard sends a separate "sync if stale" request for bank data, so signing in doesn't wait on Plaid.</p>
       </div>
       <div>
         <h3>One daily cron</h3>
-        <p>A single endpoint runs a registry of jobs (Plaid sync, exchange rates, rollovers, AI check-ins and summaries, clean-up) user by user inside a 240-second budget. Users it doesn't reach wait for the next run.</p>
+        <p>One endpoint runs a list of jobs (Plaid sync, exchange rates, rollovers, AI check-ins and summaries, clean-up) for one user at a time within a 240-second budget. Anyone it doesn't get to is picked up on the next run.</p>
       </div>
       <div>
         <h3>Webhooks</h3>
-        <p>Plaid tells the app when new transactions are ready. Each webhook's signed JWT and body hash are checked with Plaid's key, fetched with that user's own credentials, and the sync saves its cursor after every page so any trigger can resume it.</p>
+        <p>Plaid pings the app when new transactions are ready. Each webhook's signed JWT and body hash are checked against Plaid's key, fetched with that user's own credentials. The sync saves its cursor after every page, so whatever runs next can resume it.</p>
       </div>
     </div>
   </div>
@@ -393,20 +393,20 @@
   <div class="wrap">
     <div class="section-head">
       <h2 id="security-title">Security and privacy</h2>
-      <p class="lede">It holds people's bank data, so most rules are enforced by tests rather than by convention.</p>
+      <p class="lede">It holds real people's bank data, so I tried to make the important rules things the test suite checks, instead of things I have to remember.</p>
     </div>
     <ul class="checks">
-      <li><h3>Scoped to each user</h3><p>Every model owned by a user starts its queries from that user, so another user's row is a 404. A test walks every URL pattern, and a new endpoint without a cross-user case fails the suite.</p></li>
+      <li><h3>Scoped to each user</h3><p>Every user-owned model starts its queries from the signed-in user, so someone else's row is just a 404. A test walks every URL pattern, and adding an endpoint without a cross-user test case fails the suite.</p></li>
       <li><h3>Field encryption</h3><p>Account names, notes, raw bank text, Plaid tokens, AI keys and chat messages are encrypted at rest. HMAC blind indexes allow lookups and dedupe, and a command rotates keys.</p></li>
       <li><h3>Approved sign-ups</h3><p>Anyone can sign up, but each account waits for an admin to approve it from a signed, seven-day email link. Unapproved accounts are purged after 14 days.</p></li>
-      <li><h3>2FA guards the admin</h3><p>Every admin page needs an authenticator code entered in the current session. Users can turn on TOTP 2FA with recovery codes, and sign-in has lockouts and rate limits.</p></li>
+      <li><h3>2FA for the admin panel</h3><p>Every admin page needs an authenticator code entered in the current session. Users can turn on TOTP 2FA with recovery codes, and sign-in has lockouts and rate limits.</p></li>
       <li><h3>No banking identifiers to the AI</h3><p>Prompts are built only from cleaned fields: date, merchant, amount, category and totals. A scanner in the gateway blocks card numbers, SINs, transit numbers, emails, phone numbers, tokens and more before anything is sent.</p></li>
       <li><h3>Leak tests</h3><p>Fake statements salted with names, addresses, card numbers and SINs go through import and Plaid sync, then the tests read the bytes the real provider SDKs would send. Any new AI call without a leak case fails the suite.</p></li>
       <li><h3>Bring your own keys</h3><p>Each user connects their own Plaid and AI keys, stored encrypted. Production code reads no global Plaid or AI key, and a test enforces it.</p></li>
-      <li><h3>No-training providers</h3><p>Only providers whose terms bar training on prompts: Groq, Cloudflare Workers AI, and optionally the Anthropic API.</p></li>
-      <li><h3>Money math in Python</h3><p>Every amount is a Decimal and every sum is computed in Python, never with floats and never by the model. The AI reads finished figures as text.</p></li>
+      <li><h3>No-training providers</h3><p>I only use providers whose terms say they don't train on prompts: Groq, Cloudflare Workers AI, and optionally the Anthropic API.</p></li>
+      <li><h3>Money math in Python</h3><p>Every amount is a Decimal and every sum happens in Python. There are no floats, and the model never does arithmetic: it only reads finished numbers as text.</p></li>
       <li><h3>The AI only proposes</h3><p>Proposals use strict schemas and a Python preview. Each kind declares what it may write, and confirming refuses anything else. No tool can move money.</p></li>
-      <li><h3>Read-only banking</h3><p>Plaid's Transactions, Balance and Investments products only. Nothing in the app can pay, transfer or read full account numbers.</p></li>
+      <li><h3>Read-only banking</h3><p>I only use Plaid's Transactions, Balance and Investments products, so nothing in the app can pay, transfer or see full account numbers.</p></li>
       <li><h3>Statements stay in memory</h3><p>Uploads are parsed in the request and never written to disk. Only a file hash is kept, and full account numbers are stripped during import.</p></li>
     </ul>
   </div>
@@ -442,7 +442,7 @@
       <li><strong>3,923</strong><span>automated tests</span></li>
       <li><strong>10</strong><span>Django apps, 48 models</span></li>
       <li><strong>13</strong><span>milestones shipped, 99 roadmap tasks done</span></li>
-      <li><strong>3</strong><span>production releases (v1.0 to v1.2) since planning began on 22 October</span></li>
+      <li><strong>3</strong><span>production releases (v1.0 to v1.2) since I started planning on 22 October</span></li>
       <li><strong>30</strong><span>kinds of change the AI can propose</span></li>
       <li><strong>17</strong><span>read-only tools the AI chat can call</span></li>
       <li><strong>9</strong><span>kinds of identifier the scanner blocks</span></li>
@@ -455,28 +455,28 @@
   <div class="wrap">
     <div class="section-head">
       <h2 id="highlights-title">Engineering highlights</h2>
-      <p class="lede">Every architectural choice is logged with its reasons and the alternatives. Four I learned the most from:</p>
+      <p class="lede">I keep a decision log with the reasoning and the alternatives for every architectural choice. These are the four I learned the most from.</p>
     </div>
     <div class="highlights">
       <article>
-        <h3>A worker-free app on a free tier</h3>
-        <p>Vercel's Hobby plan has no worker process, one cron a day and a 300-second request limit. Instead of paying for a queue, every slow job runs inside a request under a TimeBudget and is idempotent: Plaid cursors are saved after each page, batches keep their status, and the daily cron goes user by user until its 240 seconds run out.</p>
-        <p class="lesson">Designing for "stop at any point and resume" made the code simpler to test, not harder.</p>
+        <h3>No background workers on a free tier</h3>
+        <p>Vercel's Hobby plan has no worker process, one cron run a day and a 300-second limit per request. I didn't want to pay for a queue, so every slow job runs inside a request under a TimeBudget and is idempotent: Plaid cursors are saved after each page, import batches keep their status, and the daily cron works through users one at a time until its 240 seconds are up.</p>
+        <p class="lesson">I expected the "stop anywhere and resume" rule to make the code harder to test. It ended up making it easier.</p>
       </article>
       <article>
-        <h3>Leak tests that find their own gaps</h3>
-        <p>The tests plant fake names, streets, card numbers and SINs in statements and Plaid payloads, then inspect the bytes each provider SDK would put on the wire. A syntax-tree scan finds every function that calls the AI gateway, so a new caller without a leak case fails the build.</p>
-        <p class="lesson">They found postal codes, emails and street addresses hiding in merchant names, which the cleanup now strips with the scanner's own patterns.</p>
+        <h3>Leak tests that check themselves</h3>
+        <p>The tests plant fake names, street addresses, card numbers and SINs in statements and Plaid payloads, then look at the exact bytes each provider SDK would send. A syntax-tree scan finds every function that calls the AI gateway, so if I add a new caller without a leak test, the build fails.</p>
+        <p class="lesson">They caught postal codes, emails and street addresses hiding inside merchant names. Merchant cleanup now strips those using the scanner's own patterns.</p>
       </article>
       <article>
         <h3>An assistant that can't act on its own</h3>
-        <p>The model never writes to the database. It calls propose tools; Django validates the arguments, builds a preview with numbers computed in Python, and applies the change only when the user confirms. Rows are named by opaque per-user HMAC references, and a guard test rejects any tool whose name sounds like moving money.</p>
-        <p class="lesson">Fitting about 45 tool schemas into a free tier's 8,000 tokens a minute meant picking toolsets in Python for each question, with no extra AI call.</p>
+        <p>The model never writes to the database. It calls propose tools, Django checks the arguments and builds a preview with the numbers worked out in Python, and the change only applies when the user confirms. Rows are referred to by opaque per-user HMAC references, and a guard test rejects any tool whose name sounds like it moves money.</p>
+        <p class="lesson">Getting about 45 tool schemas under the free tier's limit of 8,000 tokens a minute took a while. I ended up choosing which tools to send for each question in plain Python, without an extra AI call.</p>
       </article>
       <article>
         <h3>When an API says 200 but the data is old</h3>
-        <p>Plaid can keep answering with cached data while a bank connection silently fails, so the app was writing a stale balance as each new day's. Each sync now asks Plaid when it last heard from the bank, dates balances by that update, never overwrites a newer hand-entered balance, and warns on every page when a bank has stopped updating.</p>
-        <p class="lesson">Trusting a status code isn't the same as trusting the data.</p>
+        <p>One of my own bank connections stopped updating, but Plaid kept answering 200 with cached data, so the app saved the same old balance as each new day's. Each sync now asks Plaid when it last heard from the bank, dates balances by that update, never overwrites a newer balance I typed in by hand, and shows a warning on every page while a bank isn't updating.</p>
+        <p class="lesson">Since then I check when data was last updated before I trust it.</p>
       </article>
     </div>
   </div>
@@ -488,7 +488,7 @@
   <div class="wrap">
     <div>
       <h2 id="foot-title">Adam Price</h2>
-      <p>Fourth-year Computer Science co-op student at the University of Waterloo. Copia's code is private and available on request: get in touch through my website.</p>
+      <p>I'm a fourth-year Computer Science co-op student at the University of Waterloo. Copia's code is private, but reach out through my website if you'd like to see it.</p>
     </div>
     <div>
       <a class="btn primary" href="https://adamcraigprice.vercel.app/">adamcraigprice.vercel.app</a>
